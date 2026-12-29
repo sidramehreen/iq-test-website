@@ -1,3 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Production host is intentionally unset. Populate with absolute public URLs at launch. -->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://iq-test-website.pages.dev/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/free-iq-test/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/iq-test-for-adults/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/iq-test-for-kids/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/logical-reasoning-test/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/numerical-reasoning-test/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/spatial-reasoning-test/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/pattern-recognition-test/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/verbal-reasoning-test/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/brain-test/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/iq-score/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/iq-score-ranges/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/iq-percentile/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/iq-percentile-calculator/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/average-iq/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/what-is-a-good-iq/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/what-is-iq/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/how-iq-tests-work/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/how-accurate-are-online-iq-tests/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/iq-test-questions/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/iq-test-examples/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/iq-test-preparation/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/iq-by-age/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/iq-vs-eq/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/mensa-iq/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/faq/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/about/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/methodology/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/contact/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/privacy-policy/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/terms/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/disclaimer/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/blog/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/blog/what-is-iq/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/blog/what-is-a-good-iq/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/blog/iq-percentile-explained/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/blog/online-iq-test-accuracy/</loc></url>
+  <url><loc>https://iq-test-website.pages.dev/blog/reasoning-domains/</loc></url>
+</urlset>
